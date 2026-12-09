@@ -1,0 +1,22 @@
+[
+  {
+    "id": "welcome-2026-10",
+    "title": "삼국머지에 오신 것을 환영합니다",
+    "body": "유비와 함께하는 천하의 여정을 응원합니다! 작은 선물을 보내 드려요.",
+    "title_en": "Welcome to Samguk Merge",
+    "body_en": "We're cheering for your journey across the land with Liu Bei! Here is a small gift.",
+    "rewards": {"gems": 20, "coins": 300},
+    "from": "2026-10-20",
+    "to": "2026-12-31"
+  },
+  {
+    "id": "update-2026-12",
+    "title": "12월 업데이트 · 조조 편·손권 편이 열렸어요",
+    "body": "유비 편 5장을 마치면 타이틀과 설정의 '세력'에서 조조 편·손권 편을 고를 수 있어요. 영어도 지원합니다. 업데이트 기념 선물을 받아 가세요!",
+    "title_en": "December Update: Cao Cao and Sun Quan arrive",
+    "body_en": "Clear Liu Bei Ch. 5, then pick Cao Cao's or Sun Quan's Tale under 'Faction' on the title screen or in Settings. English is now supported too. Here is a small gift to celebrate!",
+    "rewards": {"gems": 20, "coins": 300},
+    "from": "2026-12-09",
+    "to": "2027-01-31"
+  }
+]
